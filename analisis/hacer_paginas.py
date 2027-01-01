@@ -14,16 +14,17 @@ def bloque(es):
     o = [t("| Números | a | e | i | o | u |", "| Numbers | a | e | i | o | u |"), "|" + ":---:|" * 6]
     for n, k in FILAS: o.append(f"| {n}-{n+4} | " + " | ".join(c(str(n + i), k + v) for i, v in enumerate(V)) + " |")
     o.append("| d + " + t("vocal", "vowel") + " | " + " | ".join(c("d" + v, "v" + v) for v in V) + " |")
-    o += ["", t("**Letras sueltas:** ", "**Single letters:** ") + "; ".join(f"**{l}** = " + ", ".join(s if s in us else f"*{s}*" for s in ss) for l, ss in LETRAS.items()) + ".", "",
+    o += ["", t("**Letras sueltas:** ", "**Single letters:** ") + "; ".join(f"**{l}** = " + ", ".join(s if s in us else f"*{s}*" for s in ss) for l, ss in {**LETRAS, "i": ["6", "18"]}.items()) + ".", "",
           t("**Otras sílabas:** ", "**Other syllables:** ") + ", ".join(c(s, v) for s, v in SILABAS.items() if s[0] != "d") + ".", "",
-          t("**Palabras:** ", "**Words:** ") + ", ".join(c(s, v.replace("?", " (?)")) for s, v in {"28": "V.E.", **PALABRAS, "117": "porque"}.items()) + t(". **Inferido:** 129 = el marqués de Castel Rodrigo. **Sin leer:** 125, B, M.", ". **Inferred:** 129 = the marquis of Castel Rodrigo. **Not read:** 125, B, M."), "",
-          t("**Signos que no cuentan:** 179 y 180 al final; *f* y *E*, que separan «no nos» (inferido).", "**Signs without value (nulls):** 179 and 180 at the end; *f* and *E*, which split «no nos» (inferred)."), "",
-          t("En negrita, los valores que salen en esta carta; en cursiva, los que se conocen por otras piezas o por el orden de la tabla.", "Bold: values that occur in this letter. Italic: values known from other papers or from the order of the table.")]
+          t("**Palabras:** ", "**Words:** ") + ", ".join(c(s, v.replace("?", "")) for s, v in {"28": "V.E.", **PALABRAS, "117": "porque", "129": t("el marqués de Castel Rodrigo", "the marquis of Castel Rodrigo")}.items()) + t(". **Sin leer:** 122, 123, 125, B, M.", ". **Not read:** 122, 123, 125, B, M."), "",
+          t("**Signos que no cuentan:** 179 y 180, al empezar o acabar un trozo en cifra; *f* y *E*, sueltas entre palabras (inferido).", "**Signs without value (nulls):** 179 and 180, where a passage in cipher begins or ends; *f* and *E*, alone between words (inferred)."), "",
+          t("En negrita, los valores que salen en estas dos cartas; en cursiva, los que se conocen por otras piezas o por el orden de la tabla.", "Bold: values that occur in these two letters. Italic: values known from other papers or from the order of the table.")]
     return "\n".join(o)
-lc = (R / "resultados/lectura_1675-08-14.md").read_text(encoding="utf8"); par = lambda m: re.search(f"<!-- {m} -->\n(.*?)\n<!-- /{m} -->", lc, re.S).group(1)
+def par(fecha, m):
+    lc = (R / f"resultados/lectura_{fecha}.md").read_text(encoding="utf8"); return re.search(f"<!-- {m} -->\n(.*?)\n<!-- /{m} -->", lc, re.S).group(1)
 cita = lambda s: "\n".join("> " + l if l else ">" for l in s.split("\n"))
 for f, es in (("README.es.md", True), ("README.md", False)):
     p = R / f; s = p.read_text(encoding="utf8")
-    for m, b in (("clave", bloque(es)), ("texto", cita(par("texto"))), ("english", cita(par("english")))):
+    for m, b in [("clave", bloque(es))] + [(f"{k} {d}", cita(par(d, k))) for d in ("1675-07-03", "1675-08-14") for k in ("texto", "english")]:
         assert f"<!-- {m} -->" in s, (f, m); s = re.sub(f"<!-- {m} -->.*?<!-- /{m} -->", lambda _: f"<!-- {m} -->\n{b}\n<!-- /{m} -->", s, flags=re.S)
     p.write_text(s, encoding="utf8")

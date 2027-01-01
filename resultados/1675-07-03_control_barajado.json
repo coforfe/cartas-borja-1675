@@ -1,0 +1,20 @@
+{
+ "semilla": 20280101,
+ "signos_enteros": 2664,
+ "signos_distintos": 124,
+ "sin_valor_en_la_tabla_de_Bergeyck": {
+  "117": 1,
+  "122": 2,
+  "123": 1,
+  "125": 3,
+  "129": 2,
+  "18": 1,
+  "28": 29,
+  "…": 1
+ },
+ "con_valor": 0.985,
+ "nota_tabla": -2.057,
+ "nota_barajadas_media": -3.67,
+ "nota_barajadas_mejor": -2.935,
+ "barajadas_iguales_o_mejores": 0
+}

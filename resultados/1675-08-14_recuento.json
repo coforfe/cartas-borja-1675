@@ -1,13 +1,14 @@
 {
  "signos": 2060,
  "palabras": 803,
- "entera": 732,
+ "entera": 734,
  "tapado": 44,
  "descuido": 17,
  "dudoso": 4,
- "nombre sin leer": 6,
- "enteras_%": 91.2,
- "enteras_y_tapadas_%": 96.6,
+ "nombre sin leer": 4,
+ "tapado sin suplir": 0,
+ "enteras_%": 91.4,
+ "enteras_y_tapadas_%": 96.9,
  "lista": {
   "tapado": [
    "245v.01 e[s]to",
@@ -81,12 +82,11 @@
    "249r.03 nos"
   ],
   "nombre sin leer": [
-   "246v.11 <129>",
    "246v.15 <125>",
    "247r.13 <125>",
    "247v.08 <M>",
-   "247v.12 <B>",
-   "248r.11 <129>"
-  ]
+   "247v.12 <B>"
+  ],
+  "tapado sin suplir": []
  }
 }
