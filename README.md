@@ -1,46 +1,105 @@
-# Two cipher letters from Francisco de Borja to the Duke of Villahermosa, 1675
+# Three cipher letters from Francisco de Borja to the Duke of Villahermosa, 1675
 
 [Versión en español](README.es.md)
 
-Biblioteca Nacional de España, **Mss/2410**. Written in Madrid, almost all in numbers:
+Biblioteca Nacional de España, **Mss/2414** and **Mss/2410**. Written in Madrid, almost all in numbers:
 
-- **3 July 1675**, ff. 308r-313r, eleven pages ([viewer, images 308 to 313](https://bnedigital.bne.es/bd/es/viewer?id=bfbd5a5a-eabd-48d4-8a19-702b9371b46c&page=308));
-- **14 August 1675**, ff. 245r-249r, nine pages ([viewer, images 245 to 249](https://bnedigital.bne.es/bd/es/viewer?id=bfbd5a5a-eabd-48d4-8a19-702b9371b46c&page=245)).
+- **27 and 28 February 1675**, Mss/2414, ff. 93r-96r, seven pages ([viewer, images 96 to 99](https://bnedigital.bne.es/bd/es/viewer?id=2b5b7bdd-08b6-420d-b885-c8aef73140c3&page=96));
+- **3 July 1675**, Mss/2410, ff. 308r-313r, eleven pages ([viewer, images 308 to 313](https://bnedigital.bne.es/bd/es/viewer?id=bfbd5a5a-eabd-48d4-8a19-702b9371b46c&page=308));
+- **14 August 1675**, Mss/2410, ff. 245r-249r, nine pages ([viewer, images 245 to 249](https://bnedigital.bne.es/bd/es/viewer?id=bfbd5a5a-eabd-48d4-8a19-702b9371b46c&page=245)).
 
 **In short.** Don Francisco de Borja writes to his nephew, the Duke of Villahermosa, governor of the Spanish Netherlands, and tells him bluntly how things look in Madrid.
 
+- **In February** Villahermosa has just taken over, and the outgoing governor, the count of Monterrey, will not quite leave: "the bed sheets of that government cling very much" to him. After the failure of the fleet at Messina, the court orders its generals to be imprisoned. Borja warns his nephew whom to trust and whom not.
 - **In July** there is no money for the campaign in Flanders, and Borja goes from one minister to another to get it sent. He does not yet know whether Limburg has been relieved. The Moors are besieging Oran, and the six ships bound for Barcelona have to go there. "A certain Orondo" is in prison. And he keeps a secret for the end: the duke of Holstein "is already a Catholic".
 - **In August** the allies only want "to suck from us the little blood we have left". There is no certain news of the Dutch fleet that is to go to Messina. Bellegarde has been lost. And he ends: "we are not being lost for want of means, but through waste and the bad use of them, and for want of justice and government".
 
-Both letters read in full with a table we already had, without changing it.
+All three letters read in full with a table we already had, without changing it.
 
 ## What is checked and what is not
 
-- **Checked:** the table is that of [Bergeyck's "Representación"](https://github.com/coforfe/carta-bergeyck-1676), closed before these letters were opened. It gives a value to 98.5 % of the 2,664 signs that are fully visible in the July letter and to 98.8 % of the 1,996 in the August one. Almost all the rest are 28 = V.E. (given by Andrew Beling).
+- **Checked:** the table is that of [Bergeyck's "Representación"](https://github.com/coforfe/carta-bergeyck-1676), closed before these letters were opened. It gives a value to 96.7 % of the 1,789 signs that are fully visible in the February letter, to 98.5 % of the 2,664 in the July one and to 98.8 % of the 1,996 in the August one. Most of the rest are 28 = V.E. (given by Andrew Beling); the others are code names.
 - **Checked:** how many words in cipher are read. "Whole" means that no sign is covered, corrected or doubtful.
 
-| | 3 July | 14 August | Both |
-|:---|:---:|:---:|:---:|
-| Words in cipher | 1,058 | 803 | 1,861 |
-| Whole | 941 (88.9 %) | 734 (91.4 %) | 1,675 (90.0 %) |
-| One sign covered by the binding, completed by the sense | 80 | 44 | 124 |
-| With a slip by the cipher clerk | 27 | 17 | 44 |
-| Doubtful | 3 | 4 | 7 |
-| Code names not read | 6 | 4 | 10 |
-| Fully covered | 1 | 0 | 1 |
+| | 28 February | 3 July | 14 August | All three |
+|:---|:---:|:---:|:---:|:---:|
+| Words in cipher | 751 | 1,058 | 803 | 2,612 |
+| Whole | 689 (91.7 %) | 941 (88.9 %) | 734 (91.4 %) | 2,364 (90.5 %) |
+| One sign covered by the binding, completed by the sense | 44 | 80 | 44 | 168 |
+| With a slip by the cipher clerk | 10 | 27 | 17 | 54 |
+| Doubtful | 0 | 3 | 5 | 8 |
+| Code names not read | 7 | 6 | 3 | 16 |
+| Fully covered | 1 | 1 | 0 | 2 |
 
-- **Checked:** none of 1,000 tables with the same values shuffled comes near: in July, −2.06 with the table and −2.94 for the best shuffled one; in August, −2.12 and −3.22. Measured after reading. Figures in [`resultados/1675-07-03_control_barajado.json`](resultados/1675-07-03_control_barajado.json) and [`resultados/1675-08-14_control_barajado.json`](resultados/1675-08-14_control_barajado.json).
+- **Checked:** none of 1,000 tables with the same values shuffled comes near: in February, −1.98 with the table and −2.98 for the best shuffled one; in July, −2.06 with the table and −2.94 for the best shuffled one; in August, −2.12 and −3.22. Measured after reading. Figures in [`resultados/1675-02-28_control_barajado.json`](resultados/1675-02-28_control_barajado.json), [`resultados/1675-07-03_control_barajado.json`](resultados/1675-07-03_control_barajado.json) and [`resultados/1675-08-14_control_barajado.json`](resultados/1675-08-14_control_barajado.json).
 - **Checked within the letter itself:** 129 = the marquis of Castel Rodrigo. The July letter opens in cipher with "129", who has had a relapse of his gout "and today is his day of purging", and closes in clear with "the purge has gone very well for our marquis of Castel Rodrigo". Borja had just come from La Florida, [the marquis's country house in Madrid](https://es.wikipedia.org/wiki/Real_Sitio_de_la_Florida). The August letter shows the same.
-- **Checked:** what they tell fits what is known of that summer. Limburg [fell on 21 June](https://gallica.bnf.fr/ark:/12148/btv1b6945406c), and the news had not arrived. The duke of Holstein-Rethwisch [served Spain in the Netherlands and became a Catholic in 1673](https://en.wikipedia.org/wiki/Schleswig-Holstein-Sonderburg-Pl%C3%B6n-Rethwisch). Schomberg [took Bellegarde in July](https://historynet.com/schomberg/). Ruyter [reached Cadiz on 28 September](https://armada.defensa.gob.es/html/historiaarmada/tomo5/tomo_05_08.pdf) on his way to Sicily.
+- **Checked against published history, which was not used for the reading:** the February letter says, in cipher, that orders have gone to imprison the marquis of El Viso, Don Melchor de la Cueva and the admiral general Zenteno, "each in his castle", in the kingdom of Naples; that the marquis of Vaiona is to wait in Naples; and that Montesancho is to govern the fleet. Fernández Duro tells the same from the orders in the archives ([*Armada española*, vol. V, chapter VII](https://armada.defensa.gob.es/html/historiaarmada/tomo5/tomo_05_07.pdf)): imprisoned "in different castles of the kingdom of Naples" the marquis of El Viso, de la Cueva (he writes Beltrán) and José Centeno, admiral general; the marquis of Bayona, in Naples; and the prince of Montesarchio, in command.
+- **Checked within the letter itself:** B = the King ("the innocence of B", "in the service of God and of B"). Charles II was thirteen.
+- **Identified by the facts:** D = the count of Monterrey, [governor until February 1675](https://es.wikipedia.org/wiki/Juan_Domingo_de_Haro): "all the grants and favours that D has made since he received the news of Your Excellency's appointment and his own leave to go". 175 = Italy: Don Juan de Austria goes as "vicar general of 175", and he is known to have been ordered there [as Vicar General of Italy](https://repositorio.uam.es/server/api/core/bitstreams/5df91aaa-5e08-4b94-bc35-e614c5cc486c/content).
+- **Checked:** what the other two tell fits what is known of that summer. Limburg [fell on 21 June](https://gallica.bnf.fr/ark:/12148/btv1b6945406c), and the news had not arrived. The duke of Holstein-Rethwisch [served Spain in the Netherlands and became a Catholic in 1673](https://en.wikipedia.org/wiki/Schleswig-Holstein-Sonderburg-Pl%C3%B6n-Rethwisch). Schomberg [took Bellegarde in July](https://historynet.com/schomberg/). Ruyter [reached Cadiz on 28 September](https://armada.defensa.gob.es/html/historiaarmada/tomo5/tomo_05_08.pdf) on his way to Sicily.
 - **Checked against another letter, in another cipher:** José de Mendieta, the duke's agent in Madrid, writes to him [on 4 July 1675](https://github.com/coforfe/cartas-mendieta-1675), one day later, and tells the same story. He too answers the duke's letter "of the 12th of last month". He too says that the president of the treasury was called to the junta over the bills, that a payment by instalments has been agreed (he says six; Borja, four monthly ones), that the courier was held back for this reason, and that there is a new expense "with the siege of Oran". It is a partial reading, also ours, but with another table: Andrew Beling's for the Constable's letters.
-- **Inferred:** "Ze[n]tani" is Francisco Centani, [a businessman with contracts for Flanders](https://dbe.rah.es/biografias/22901/francisco-centani), named honorary councillor of the treasury nine days after the July letter. The "certain Orondo", about whom Borja is unsure ("if I remember rightly"), would be the Alonso de "Agilarrondo" of Mendieta's letter. 122 may be "Their Majesties".
-- **Not read:** who "125" (a minister who deals with the president of the treasury), "122", "123", "M" and "B" are.
-- **We have found no period decipherment** on the neighbouring leaves we looked at (images 241 to 253, 307 and 313). The rest of the volume, NOT CHECKED. Nor have we found any earlier published reading.
+- **Inferred:** "Ze[n]tani" is Francisco Centani, [a businessman with contracts for Flanders](https://dbe.rah.es/biografias/22901/francisco-centani), named honorary councillor of the treasury nine days after the July letter. The "certain Orondo", about whom Borja is unsure ("if I remember rightly"), would be the Alonso de "Agilarrondo" of Mendieta's letter. 122 may be "Their Majesties" or the queen regent.
+- **Not read:** who "125" (a minister who deals with the president of the treasury), "122", "123" (someone with a vote and power in Madrid), "132" (he had a *tercio* in Flanders), "158" and "M" are. Nor do we know who "Demote" is, a man Borja does not trust.
+- **We have found no period decipherment** on the neighbouring leaves we looked at (Mss/2410, images 241 to 253, 307 and 313; Mss/2414, images 92 to 103). The rest of the volumes, NOT CHECKED. Nor have we found any earlier published reading.
 - **NOT CHECKED:** no expert has reviewed the reading. The signs were copied by an AI model (Claude), with a second look at the doubtful places and at every line end; there is no second independent copy.
 
 ## Reading
 
 In square brackets, letters covered by the binding or missing in the original. Punctuation and capitals are ours. The ç is written here as c: «esfuercos» is «esfuerços».
+
+### Letter of 27 and 28 February 1675
+
+Here the square brackets also mark the three code names worked out from this letter: [the King], [Monterrey] and [Italy].
+
+<!-- texto 1675-02-28 -->
+> *[En claro]* Sobrino y señor mio: el hordinario no llego hasta ayer, y a la noche recevi su carta de V.E. de 6 de el corriente, con mucho gusto de saver de su salud de V.E. y de la de mi señora la Duquessa mi prima, a cuyos pies suplico me ponga V.E.; yo lo passo siempre, aunque en pie, con la molestia de mis achaques, pero de qualquiera suerte a la obediencia de V.E., como professan mi afecto y obligacion. Claro esta que en V.E. y en su gran punto y christiandad no cave otra cossa de lo que me dice, y assi siempre he aprovado la grande prudencia y christiandad con que *[empieza la cifra]* se ha portado entre el «123» i [Monterrey], con que V.E. ha ganado mucho, para con Dios i para con los hombres; pero en dar quenta con la verdad que V.E. professa de el estado que esto tiene, y en el que ultimamente lo ha puesto i dejado [Monterrey], es mui preciso; i io me valdre de las noticias que V.E. me da i con las advertencias que me dice, para que lo entiendan los ministro[s] de nuestra confianca; i de lo que me dijeren avisare a V.E. con otro correo.
+>
+> Aunque es muy diferente veer las cosas de cer[ca] que de lejo[s], pero asiguro a V.E. que no se me escondia el estado de essas quando alentava a V.E. a que, si Dios le he[cha]va essa carga, bajasse la caveza, sacrifi[ca]ndose como lo ha hecho al servicio [de] Dios i del [Rey]. Ello no puede estar [ma]s peligroso por todas las circunstancias que V.E. me dice, i muchas de ella[s] tengo ponderado a V.E. en la antecedente, con lo[s] malos sucesos de la Alsacia i Me[ci]na, a donde se resolvio que fuese el se[ño]r don Juan como governador jenera[l] de la mar i vicario jeneral de [Italia]; i dicen que ha respondido acetando i que pa[r]tira luego.
+>
+> Embiaron orden para que al [ma]rques de el Viso, don Melchor de la Cue[va] i al almirante jeneral Zen[te]no los pongan cada uno en su casti[llo] en el reino, i fuera de la ciudad de Na[po]les; i el de Vaiona vaia a Napo[le]s, sin salir de alli; que «122» nombra visitador i junta para conocer de la cau[sa]; que Montesancho govierne con los honores de jeneral la armada, y las esquadras de galeras los teniente[s] i quatralvos que les toca. Han sido tan uniformes las cartas contra estos cavos que obligo a esta resolucion, sin haver tenido las suyas. No obstante esta diversion, se han ajustado, que V.E. savra; reconozco que van tarde i que por mucha mas que fueran no bastaran; pero confio en nuestro Señor que ha de mirar por esta monarchia i por la innocencia de el [Rey], i aiudar el santo celo i yntencion de V.E., a quien suplico dilate su coracon en ella confianca, i crea que todos conocen el peligro i la dificultad, i que por V.E. no quedara; antes bien, en el estado pressente, solo por su mano podra tener algun reparo.
+>
+> I a V.E. haura visto lo que le escrivi de «d. Motes», i siempre juzgue que V.E. le conocia (como me dice). Valerse de el para hacer el servicio de el [Rey], siendo preciso, es bien; pero de manera que vean que V.E. le conoce i que no le govierna a V.E.
+>
+> Mucho se le pegan las sabana[s] de esse govierno a [Monterrey], i, como no fuera para lo que hace, poco importava; io sospeche que la detencion era por pescar la remesa de los 300 [mil] escudos; pero, como V.E. me dice que los ha repartido, i lo poco o nada que queda, juzgo que fue a V.E. I a V.E. haura recevido [o]tra para los confederados, i la de quatrocientos mil escudo[s] para sus asistencias de V.E., a mas de el a[si]ento de las mesadas, que creo haura remitido. Esforcare con los ami[go]s que insten para que vaia mas. I V.E. lo ha[ga] assi continuamente con todos, i quanto [a]nte[s] venga la planta que dige de el [e]stado de la hacienda, militar i po[li]tico, en que [Monterrey] lo deja.
+>
+> Muy bien ha de parecer a los bien intencionados i paci[fi]cos las amistades que V.E. ha hecho entre el [Monterrey] i «132»; dudo lo mismo de el «123». [V.E.] hace mui bien en escrivirselo to[do], haciendo confianca de el, pero con la re[se]rva que V.E. me dice tenga con otros, que [es]ta siempre es mas segura, i mas conocien[do]lo[s].
+>
+> A Quiñones tope con Castel Rodrigo; va muy en estar a los ordenes de V.E. con toda summision. No ha parecido, que io sepa. De Vademont no digo cossa a V.E., porque alla lo saura. Dicen que han consultado la armada de Unquerque [Dunquerque]; no se que se haia dado. *[En claro]* Nuestro Señor guarde a V.E. los muchos años que desseo, suplico y he menester. Madrid, febrero 27 de 1675.
+>
+> El correo se ha detenido un dia, y assi puedo dar quenta a V.E. de lo que ayer hice en su servicio, *[cifra]* communicando con los señores duque de Alba, conde de Villaumbrosa i Castel Rodrigo lo que V.E. me escrive, de que se han escandalizado arto i han juzgado por preciso que se tenga esta noticia. Villaumbro[sa] responde a V.E. i le dice como io; le he visto, es muy fino de V.E. Dijome que ia havian emviado las letras de el asiento de las mesadas i que se procura embiar mas. Castel Rodrigo esta tambien fini[s]simo i commigo ha estrechado amistad, i me dijo que [Monterrey] aca se le ha de agazapar, pero que le conoce, i que, aunque no pendenciara, esta tan de parte de la racon que procurara hacer consulta para que se de orden a V.E. para que annule i deshaga todas las mer[ce]des i gracias que [Monterrey] ha hecho desde que le llego el nombramiento de V.E. i su licencia.
+>
+> Dale mucho cuidado Cambra[i], segun las prevencione[s] de el enemigo, que es placa de mas reputacion que [de]fensa, i haria gran ruido su perdi[da]; que se lo digesse a V.E. para que prevenga lo posible. Al «123» no he visto; V.E., que le escrive lo mismo. Con solo su voto, i [sie]ndo consultados por Estado los mas di[g]nos de esse exercito, se dio a [C]obarrubias el tercio de «132», [que] ha parecido arto mal; i Alba me dijo se le escriviesse a V.E. quan poderoso e[s] su amigo. No me he atrevido a declarar no con otro, por las inclusi[o]nes savidas i por las que ignoro; pero no hace falta, porque muchos escriven […] de hai con mas claridad que V.E. lo [que] por despedida hace [Monterrey].
+>
+> I Galban me mo[s]tro dos cartas, i quedo commigo se las le[e]ria «158», i le daria minuta de lo que conti[e]ne[n] para que la llevase a la junta, como se la ha pedido otras veces de lo que de hai le escriven en quanto a «de Mote». Vuelvo a decir a V.E. que se aproveche de el, pero no se fie de el, ni sea de modo que piensen que es valido i poderoso con V.E., porque alla i aca seria mal visto esto.
+>
+> *[En claro]* Quando V.E. escriva a el señor Duque de Alba, digale V.E. que por mi ha entendido la fineça con que le hace merced. Nuestro Señor guarde a V.E. Madrid, 28 de febrero de 1675. Besa la mano de V.E. su tio y mayor servidor, Francisco de Borja.
+<!-- /texto 1675-02-28 -->
+
+#### English translation
+
+<!-- english 1675-02-28 -->
+> *[In clear]* Nephew and my lord: the ordinary post did not arrive until yesterday, and at night I received Your Excellency's letter of the 6th of this month, with great pleasure at hearing of your health and of that of my lady the Duchess, my cousin, at whose feet I beg Your Excellency to place me. I go on as always, though on my feet, with the trouble of my ailments, but in any case at Your Excellency's command, as my affection and duty profess. It is clear that in Your Excellency, with your great sense of honour and your Christian feeling, nothing else is possible than what you tell me, and so I have always approved the great prudence and Christian feeling with which *[the cipher begins]* you have behaved between "123" and [Monterrey], by which Your Excellency has gained much, both with God and with men; but it is most necessary to give an account, with the truth that Your Excellency professes, of the state in which all this is, and of that in which [Monterrey] has lately put it and left it; and I shall make use of the news Your Excellency gives me, and with the warnings you mention, so that the ministers we trust may understand it; and I shall let Your Excellency know by another courier what they tell me.
+>
+> Although it is very different to see things from near and from afar, I assure Your Excellency that the state of things there was not hidden from me when I encouraged you, if God should lay that burden on you, to bow your head and sacrifice yourself, as you have done, in the service of God and of [the King]. It could not be more dangerous, for all the circumstances Your Excellency tells me, and many of them I weighed for you in my last letter, together with the bad events in Alsace and Messina, where it was resolved that the lord Don Juan should go as governor general of the sea and vicar general of [Italy]; and they say that he has answered accepting, and that he will leave at once.
+>
+> They sent orders that the marquis of El Viso, Don Melchor de la Cueva and the admiral general Centeno should each be put in his own castle in the kingdom, and outside the city of Naples; and that the marquis of Bayona should go to Naples, and not leave it; that "122" names a judge to inspect them and a junta to hear the case; that Montesarchio should govern the fleet with the honours of a general, and the lieutenants and *cuatralbos* whose turn it is the squadrons of galleys. The letters against these commanders were so much of one voice that they forced this decision, without waiting for their own. In spite of this diversion, [the remittances] have been agreed, as Your Excellency will learn; I recognise that they go late, and that even if they were much larger they would not be enough; but I trust in Our Lord that He will look after this monarchy and the innocence of [the King], and help Your Excellency's holy zeal and intention, whom I beg to open your heart to this confidence, and to believe that everyone knows the danger and the difficulty, and that nothing will fail through Your Excellency; rather, in the present state, only by your hand can there be some remedy.
+>
+> Your Excellency will have seen what I wrote to you about "d. Motes", and I always thought that you knew him (as you tell me). To make use of him for the service of [the King], when it is necessary, is right; but in such a way that they see that Your Excellency knows him and that he does not govern Your Excellency.
+>
+> The bed sheets of that government cling very much to [Monterrey] [he cannot bring himself to leave it], and if it were not for what he is doing, it would matter little; I suspected that the delay was to fish for the remittance of the 300 thousand escudos; but as Your Excellency tells me that he has shared them out, and how little or nothing is left, I think it went to Your Excellency. And you will have received another for the allies, and that of four hundred thousand escudos for your own assistance, besides the contract for the monthly payments, which I believe will have been sent. I shall press our friends to insist that more should go. And let Your Excellency do the same constantly with everyone, and may the plan that I mentioned come as soon as possible, of the state, of the treasury, military and political, in which [Monterrey] leaves it.
+>
+> The friendship that Your Excellency has made between [Monterrey] and "132" will seem very good to the well-intentioned and peaceable; I doubt the same of "123". Your Excellency does very well to write everything to him, showing him confidence, but with the reserve that you tell me to keep with others, for this is always safer, and more so when one knows them.
+>
+> I came across Quiñones with Castel Rodrigo; he is very ready to be at Your Excellency's orders with all submission. He has not appeared, that I know. Of Vaudémont I say nothing to Your Excellency, because you will know it there. They say that they have made a proposal about the fleet of Dunkirk; I do not know that it has been granted. *[In clear]* May Our Lord keep Your Excellency the many years that I wish, beg and need. Madrid, 27 February 1675.
+>
+> The courier has been held back a day, and so I can give Your Excellency an account of what I did yesterday in your service, *[cipher]* telling the lords duke of Alba, count of Villaumbrosa and Castel Rodrigo what Your Excellency writes to me, at which they were greatly scandalised, and judged it necessary that this should be known. Villaumbrosa is answering Your Excellency and tells you the same as I do; I have seen him, and he is very well disposed towards you. He told me that they had already sent the bills of the contract for the monthly payments, and that they are trying to send more. Castel Rodrigo is also extremely well disposed, and has drawn close to me in friendship, and told me that here [Monterrey] will crouch down before him, but that he knows him, and that, although he will not pick a quarrel, he is so much on the side of reason that he will try to have a proposal made for Your Excellency to be ordered to annul and undo all the grants and favours that [Monterrey] has made since he received the news of Your Excellency's appointment and his own leave to go.
+>
+> Cambrai gives him great concern, in view of the enemy's preparations, for it is a place of more reputation than strength, and its loss would make a great noise; he asked me to tell Your Excellency so, that you may provide for it as far as possible. I have not seen "123"; Your Excellency, who writes the same to him [?]. By his vote alone, although the worthiest men of that army had been proposed by the Council of State, the *tercio* of "132" was given to Covarrubias, which has been thought very wrong; and Alba told me that Your Excellency should be written how powerful his friend is. I have not dared to declare myself to any other, because of the connections that are known and of those I do not know; but there is no need, because many write […] from there, more plainly than Your Excellency, what [Monterrey] does by way of farewell.
+>
+> And Galbán showed me two letters, and agreed with me that he would read them to "158" and give him a note of their contents to take to the junta, as he has asked him at other times of what they write to him from there about "de Mote". I tell Your Excellency again to make use of him, but not to trust him, nor in such a way that they think he is your favourite and powerful with you, because both there and here this would be ill regarded.
+>
+> *[In clear]* When Your Excellency writes to the lord Duke of Alba, tell him that you have learnt from me of the kindness with which he favours you. May Our Lord keep Your Excellency. Madrid, 28 February 1675. Your Excellency's uncle and greatest servant kisses your hand, Francisco de Borja.
+<!-- /english 1675-02-28 -->
 
 ### Letter of 3 July 1675
 
@@ -170,30 +229,30 @@ The numbers run in rows of five: consonant plus *a, e, i, o, u*. The low numbers
 | 90-94 | 90 = **ra** | 91 = **re** | 92 = **ri** | 93 = **ro** | 94 = **ru** |
 | 95-99 | 95 = **sa** | 96 = **se** | 97 = **si** | 98 = **so** | 99 = **su** |
 | 100-104 | 100 = **ta** | 101 = **te** | 102 = **ti** | 103 = **to** | 104 = **tu** |
-| 105-109 | 105 = **cha** | 106 = **che** | *107 = chi* | 108 = **cho** | 109 = **chu** |
-| 110-114 | 110 = **lla** | 111 = **lle** | *112 = lli* | 113 = **llo** | *114 = llu* |
+| 105-109 | 105 = **cha** | 106 = **che** | 107 = **chi** | 108 = **cho** | 109 = **chu** |
+| 110-114 | 110 = **lla** | 111 = **lle** | 112 = **lli** | 113 = **llo** | *114 = llu* |
 | d + vowel | da = **va** | de = **ve** | di = **vi** | do = **vo** | du = **vu** |
 
 **Single letters:** **a** = 4, 26; **b** = 25; **c** = 24; **d** = 23; **e** = 2, 22; **f** = 21; **g** = 20; **h** = 19; **i** = 6, 18; **l** = 17; **m** = 16; **n** = 15; **o** = 3, 14; **p** = 13; **r** = 11; **s** = 10, n, ø; **t** = 9; **u** = 1, 8; **x** = *7*; **z** = 5.
 
 **Other syllables:** 85 = **qua**, 86 = **que**, 87 = **qui**, *88 = quo*, xa = **que**, se = **xe**, *si = xi*, *so = xo*, ta = **ña**, to = **ño**, fi = **is**, *fo = os*.
 
-**Words:** 28 = **V.E.**, 115 = **aunque**, 116 = **para**, *119 = haviendo*, 120 = **como**, *147 = Duque*, 171 = **Francia**, *172 = Inglaterra*, 173 = **Olanda**, 178 = **Flandes**, 117 = **porque**, 129 = **the marquis of Castel Rodrigo**. **Not read:** 122, 123, 125, B, M.
+**Words:** 28 = **V.E.**, 115 = **aunque**, 116 = **para**, *119 = haviendo*, 120 = **como**, *147 = Duque*, 171 = **Francia**, *172 = Inglaterra*, 173 = **Olanda**, 178 = **Flandes**, 117 = **porque**, 129 = **the marquis of Castel Rodrigo**, 175 = **Italy**, B = **the King**, D = **the count of Monterrey**. **Not read:** 122, 123, 125, 132, 158, M.
 
 **Signs without value (nulls):** 179 and 180, where a passage in cipher begins or ends; *f* and *E*, alone between words (inferred).
 
-Bold: values that occur in these two letters. Italic: values known from other papers or from the order of the table.
+Bold: values that occur in these three letters. Italic: values known from other papers or from the order of the table.
 <!-- /clave -->
 
 ## How it was done
 
 1. Copy of the numbers from the BNE viewer, line by line, without downloading images.
-2. Second look at the doubtful signs and the line ends, enlarged; division into words ([July](transcripcion/1675-07-03_v2.txt), [August](transcripcion/1675-08-14_v2.txt)). Every covered, corrected or doubtful sign is marked.
-3. Reading and count: `python3 -I analisis/leer_carta.py . 1675-07-03` (or `1675-08-14`).
+2. Second look at the doubtful signs and the line ends, enlarged; division into words ([February](transcripcion/1675-02-28_v2.txt), [July](transcripcion/1675-07-03_v2.txt), [August](transcripcion/1675-08-14_v2.txt)). Every covered, corrected or doubtful sign is marked.
+3. Reading and count: `python3 -I analisis/leer_carta.py . 1675-07-03` (or `1675-02-28`, `1675-08-14`).
 4. Control: `python3 -I analisis/control_barajado.py . 1675-07-03 PATH_TO_QUIJOTE.txt` (seed 20280101).
 
 ## Credits
 
-- Images: Biblioteca Nacional de España, Mss/2410, CC BY 4.0.
+- Images: Biblioteca Nacional de España, Mss/2410 and Mss/2414, CC BY 4.0.
 - Andrew Beling published 81 values of this cipher, among them 28 = V.E., in [the study of the 1673 letter](https://github.com/dbourdeau/cyphersolver/tree/main/research/borja_villahermosa_1673). Brice Dudout located the Villahermosa correspondence for Cyphersolver.
 - Text, CC BY 4.0; programs, MIT.

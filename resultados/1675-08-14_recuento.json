@@ -4,8 +4,8 @@
  "entera": 734,
  "tapado": 44,
  "descuido": 17,
- "dudoso": 4,
- "nombre sin leer": 4,
+ "dudoso": 5,
+ "nombre sin leer": 3,
  "tapado sin suplir": 0,
  "enteras_%": 91.4,
  "enteras_y_tapadas_%": 96.9,
@@ -77,6 +77,7 @@
   ],
   "dudoso": [
    "245v.18 re[du]cido",
+   "247v.12 Rey",
    "248r.07 podra",
    "248r.16 menos",
    "249r.03 nos"
@@ -84,8 +85,7 @@
   "nombre sin leer": [
    "246v.15 <125>",
    "247r.13 <125>",
-   "247v.08 <M>",
-   "247v.12 <B>"
+   "247v.08 <M>"
   ],
   "tapado sin suplir": []
  }
