@@ -1,14 +1,14 @@
 {
  "signos": 2768,
  "palabras": 1058,
- "entera": 941,
+ "entera": 943,
  "tapado": 80,
  "descuido": 27,
  "dudoso": 3,
- "nombre sin leer": 6,
+ "nombre sin leer": 4,
  "tapado sin suplir": 1,
- "enteras_%": 88.9,
- "enteras_y_tapadas_%": 96.5,
+ "enteras_%": 89.1,
+ "enteras_y_tapadas_%": 96.7,
  "lista": {
   "tapado": [
    "308v.02 summa[me][n]te",
@@ -128,11 +128,9 @@
   ],
   "nombre sin leer": [
    "308v.11 <125>",
-   "311r.19 <122>",
    "311r.20 <125>",
    "312r.04 <123>",
-   "312r.22 <125>",
-   "312v.06 <122>"
+   "312r.22 <125>"
   ],
   "tapado sin suplir": [
    "309v.01 …"

@@ -1,14 +1,14 @@
 {
  "signos": 1855,
  "palabras": 751,
- "entera": 689,
+ "entera": 690,
  "tapado": 44,
  "descuido": 10,
  "dudoso": 0,
- "nombre sin leer": 7,
+ "nombre sin leer": 6,
  "tapado sin suplir": 1,
- "enteras_%": 91.7,
- "enteras_y_tapadas_%": 97.6,
+ "enteras_%": 91.9,
+ "enteras_y_tapadas_%": 97.7,
  "lista": {
   "tapado": [
    "93v.01 cer[ca]",
@@ -71,7 +71,6 @@
   "dudoso": [],
   "nombre sin leer": [
    "93r.11 <123>",
-   "93v.22 <122>",
    "94v.21 <132>",
    "94v.21 <123>",
    "95v.09 <123>",

@@ -16,7 +16,7 @@ def signo(s):
 out, pal, abierta, n, base = [], [], None, 0, 0
 for l in (R / f"transcripcion/{F}_v2.txt").read_text(encoding="utf8").splitlines():
     if not l or l[0] == "#": continue
-    ref, *ws = l.split(); linea = []
+    ref, *ws = l.split(); linea = []; ws = [w for w in ws if not (w[0] == "{" and w[-1] == "}" and "." not in w)] or ws[:1]  # relleno suelto
     sigue = ws[-1].endswith("-"); ws[-1] = ws[-1][:-1] if sigue else ws[-1]
     for i, w in enumerate(ws):
         if w == "=": linea.append("="); continue
