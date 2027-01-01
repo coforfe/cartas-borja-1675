@@ -27,6 +27,7 @@ Las cuatro se leen con una tabla de sílabas que ya conocíamos, sin cambiarla. 
 |:---|:---:|:---:|:---:|:---:|:---:|
 | Palabras en cifra | 751 | 1.058 | 803 | 880 | 3.492 |
 | Enteras | 690 (91,9 %) | 943 (89,1 %) | 734 (91,4 %) | 749 (85,1 %) | 3.116 (89,2 %) |
+| Recuento de Cyphersolver | 677 (90,1 %) | 941 (88,9 %) | 734 (91,4 %) | 745 (84,7 %) | 3.097 (88,7 %) |
 | Con signos tapados por la encuadernación, que completa el sentido | 44 | 80 | 44 | 98 | 266 |
 | Con un descuido de quien cifró | 10 | 27 | 17 | 15 | 69 |
 | Dudosas | 0 | 3 | 5 | 2 | 10 |

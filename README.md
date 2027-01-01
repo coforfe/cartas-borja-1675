@@ -27,6 +27,7 @@ All four read with a syllable table we already had, without changing it. The las
 |:---|:---:|:---:|:---:|:---:|:---:|
 | Words in cipher | 751 | 1,058 | 803 | 880 | 3,492 |
 | Whole | 690 (91.9 %) | 943 (89.1 %) | 734 (91.4 %) | 749 (85.1 %) | 3,116 (89.2 %) |
+| Cyphersolver's count | 677 (90.1 %) | 941 (88.9 %) | 734 (91.4 %) | 745 (84.7 %) | 3,097 (88.7 %) |
 | With signs covered by the binding, completed by the sense | 44 | 80 | 44 | 98 | 266 |
 | With a slip by the cipher clerk | 10 | 27 | 17 | 15 | 69 |
 | Doubtful | 0 | 3 | 5 | 2 | 10 |
